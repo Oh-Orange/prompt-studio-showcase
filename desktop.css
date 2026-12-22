@@ -1,0 +1,9 @@
+.windowbar{display:none}.app{height:100vh;min-height:0}
+.runtime-path{font-size:11px;word-break:break-all;max-width:550px;color:var(--muted)}
+.save-error{position:fixed;bottom:0;left:0;right:0;z-index:60;background:#a9424d;color:white;padding:12px 20px;font-size:13px}
+.setting-wide{width:100px}.editorpane textarea{tab-size:2}
+.focus-mode .app{height:100vh}
+.variable-editor-row{margin-bottom:12px}.variable-editor-row code{display:block;font-size:11px;color:var(--muted);margin-top:5px}
+.backup-list{font-size:12px;line-height:1.8}
+.save-error button{margin-left:14px;background:white;color:#a9424d;border:0;padding:5px 10px}
+.close-overlay{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#ffffffc9;color:var(--ink);font-size:15px;pointer-events:auto}.theme-dark .close-overlay{background:#1e2532d9}

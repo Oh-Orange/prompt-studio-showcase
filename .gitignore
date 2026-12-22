@@ -1,0 +1,59 @@
+# Python and local virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build output and packaged binaries
+build/
+build-*/
+dist/
+release/
+*.exe
+*.dll
+*.pyd
+
+# Archives can contain private backups or old builds
+*.zip
+*.7z
+*.rar
+
+# Local workspaces, databases, exports, logs and browser profiles
+demo-data/
+user-data/
+workspace-data/
+real-data/
+.prompt-studio/
+PromptStudio/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+.acceptance-*/
+.reliability-*/
+.rich-*/
+.focus-*/
+.native-*/
+.packaged-*/
+.close-*/
+*.prototype-browser-profile*/
+.*浏览器-*/
+
+# Secrets and credentials must never be committed
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Editors and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

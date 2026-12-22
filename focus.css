@@ -1,0 +1,32 @@
+.focus-dock,.focus-find-trigger,.focus-find-close{display:none}
+.focus-mode .editorbody>.focus-dock{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex:none;height:36px;padding:0 18px;background:var(--paper)}
+.focus-dock button{border-color:transparent;background:transparent;color:var(--muted);min-height:28px;padding:3px 9px;font-size:12px;opacity:.68;transition:opacity .16s,color .16s,background .16s}
+.focus-dock:hover button,.focus-dock:focus-within button{opacity:1}
+.focus-dock button:hover{color:var(--ink);background:var(--soft)}
+.focus-dock button:focus-visible{opacity:1;outline:2px solid var(--accent);outline-offset:1px}
+.focus-pure .entrybar,.focus-pure .entry-tags-row,.focus-pure .entry-origin,.focus-pure .skilltabs,.focus-pure #inspector,.focus-pure .statusbar{display:none!important}
+.focus-mode .editorbody .panetitle{display:none}
+.focus-mode:not(.focus-find-open) .editorbody>.findbar{display:none}
+.focus-mode .focus-find-close{display:inline-flex;align-items:center;justify-content:center;font-size:19px;line-height:1;margin-left:auto;width:28px;padding:0;flex:none}
+.focus-mode .findbar{padding:6px 24px;min-height:40px;gap:8px;flex-wrap:wrap;background:var(--paper)}
+.focus-mode .findbar .readstate,.focus-mode .findbar [data-action="copy-md"]{display:none}
+.focus-mode .findbar input{flex:1;max-width:340px;width:120px;min-height:28px}
+.focus-mode .editorgrid{min-height:0}
+.focus-mode .previewscroll{padding:16px 40px 48px}
+.focus-mode .editorwrap{padding-top:12px;padding-bottom:28px}
+.focus-mode.view-preview .previewscroll>.markdown{max-width:960px;margin:0 auto}
+.focus-tools-open .entrybar{min-height:0!important;padding:7px 24px!important;gap:5px 12px;grid-template-columns:minmax(0,1fr) auto}
+.focus-tools-open .entrybar .focus-back,.focus-tools-open .entrybar [data-action="fullscreen"]{display:none!important}
+.focus-tools-open .entry-main{gap:8px}
+.focus-tools-open .entryactions{gap:5px}
+.focus-tools-open .entryactions button{min-height:27px;padding:3px 8px;font-size:12px}
+.focus-tools-open .focus-find-trigger{display:inline-flex}
+.focus-tools-open .entry-tags-row{padding:4px 24px;max-height:34px;flex-wrap:nowrap;overflow:auto;white-space:nowrap;scrollbar-width:thin}
+.focus-tools-open .entry-tags-row>*{flex:none}
+.focus-tools-open .entry-origin{padding:4px 24px;max-height:48px;overflow:auto}
+.focus-tools-open .skilltabs{padding:5px 24px}
+.focus-tools-open .statusbar{height:27px;padding:0 24px}
+.theme-dark .focus-dock button{background:transparent;color:var(--muted)}
+.theme-dark .focus-dock button:hover{background:var(--soft);color:var(--ink)}
+@media(max-width:1050px){.focus-tools-open .entrybar{grid-template-columns:minmax(0,1fr) auto}.focus-tools-open .reader-controls{justify-content:flex-end;flex-wrap:nowrap}.focus-mode .previewscroll{padding:16px 24px 40px}.focus-mode .findbar{flex-wrap:nowrap}}
+@media(prefers-reduced-motion:reduce){.focus-dock button{transition:none}}

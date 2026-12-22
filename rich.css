@@ -1,0 +1,26 @@
+.markdown img.rich-image{display:block;max-width:100%;max-height:650px;height:auto;margin:16px auto;border-radius:8px;cursor:zoom-in;object-fit:contain}
+.markdown .rich-image:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.rich-image-missing,.rich-render-error{display:block;font:12px/1.6 'Microsoft YaHei',sans-serif;color:#9c5534;background:#fff5e9;padding:10px 12px;border-radius:8px;overflow-wrap:anywhere}
+.markdown .task-list-item{list-style:none}.markdown .task-list-item>input{width:14px;height:14px;margin:0 8px 0 -20px;vertical-align:middle}
+.markdown .task-list-item input[type="checkbox"]{display:inline-block;width:14px;height:14px;min-height:0;margin:0 7px 0 -20px;padding:0;vertical-align:-2px}
+.markdown del{color:var(--muted)}.markdown pre{overflow:auto;white-space:pre}.markdown pre code{font-family:Consolas,'Microsoft YaHei',monospace;white-space:pre;font-size:.95em}
+.markdown table{display:block;max-width:100%;overflow-x:auto}.markdown ol ol,.markdown ul ul,.markdown ul ol,.markdown ol ul{margin:4px 0}
+.markdown .hljs-keyword,.markdown .hljs-selector-tag{color:#8250df}.markdown .hljs-string,.markdown .hljs-attr{color:#0a6b55}.markdown .hljs-number,.markdown .hljs-literal{color:#176aac}.markdown .hljs-comment{color:#758397}.markdown .hljs-title{color:#a54513}
+.rich-diagram{position:relative;margin:20px 0;border:1px solid var(--line,#e1e6ed);border-radius:10px;background:#fff;overflow:hidden;color:#384250}
+.rich-diagram-display{position:relative;min-height:68px;padding:28px 16px 18px;overflow:auto;text-align:center;font-size:12px;line-height:1.5}
+.rich-diagram-display>svg{display:block;max-width:100%;height:auto;margin:auto}
+.rich-diagram-tools{position:absolute;right:8px;top:7px;display:flex;gap:2px;padding:2px;border-radius:7px;background:rgba(255,255,255,.96);opacity:0;transition:opacity .15s;box-shadow:0 1px 5px #20304012}
+.rich-diagram:hover .rich-diagram-tools,.rich-diagram:focus-within .rich-diagram-tools{opacity:1}
+.rich-diagram-tools button{padding:3px 7px;min-height:24px;font-size:11px;border:0;color:#526175;background:transparent;border-radius:5px}
+.rich-diagram-tools button:hover{background:#eef1f7;color:#465ab1}
+.rich-diagram:not([data-render-state="ready"]) [data-rich="png"],.rich-diagram:not([data-render-state="ready"]) [data-rich="svg"]{display:none}
+.rich-diagram-source{border-top:1px solid #edf0f5;text-align:left;background:#f8f9fc}.rich-diagram-source:not([open]){display:none}.rich-diagram-source summary{padding:8px 12px;font-size:12px;cursor:pointer}.markdown .rich-diagram-source pre{border:0;margin:0;border-radius:0;color:#394457;background:#f8f9fc}
+.rich-updating{display:block;font-size:11px;color:#7a8595;padding-top:8px}
+.rich-worker{position:fixed;left:-20000px;top:0;width:1400px;height:1000px;border:0;pointer-events:none}
+.rich-source-measure{position:fixed;left:-30000px;top:0;visibility:hidden;pointer-events:none}
+.rich-viewer{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;background:#f2f4f8;color:#344054;font-family:'Microsoft YaHei',sans-serif}
+.rich-viewer-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:8px 20px;background:#fff;border-bottom:1px solid #e2e7ef;font-size:13px}.rich-viewer-bar>div{display:flex;align-items:center;gap:6px}.rich-viewer-bar button{font-size:12px;min-height:30px;padding:5px 10px;border:1px solid #e1e6ed;background:#fff;color:#526175;border-radius:6px}.rich-viewer-bar button:hover{background:#eef1f7}.rich-zoom{display:inline-block;min-width:43px;text-align:center;font-size:11px}
+.rich-viewer-stage{flex:1;min-height:0;overflow:auto;cursor:grab;padding:40px;overscroll-behavior:contain}.rich-viewer-stage.dragging{cursor:grabbing}.rich-viewer-canvas{background:#fff;box-shadow:0 4px 30px #24304712;margin:auto;flex:none}.rich-viewer-canvas>svg,.rich-viewer-canvas>img{display:block;pointer-events:none;user-select:none;max-height:none!important;border-radius:0!important;margin:0!important}
+.theme-dark .rich-render-error{background:#493a29;color:#ffe0ac}
+@media(max-width:1100px){.rich-viewer-bar{padding:8px 12px;gap:8px}.rich-viewer-bar>span{max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rich-viewer-bar button{padding:5px 7px}.rich-viewer-stage{padding:20px}}
+@media(hover:none){.rich-diagram-tools{opacity:1}}
